@@ -1,6 +1,7 @@
 ### Getting Started
 * Update to ruby-processing-2.6.11+ to get support for 'watching' glsl files
 * Use an editor that supports 'glsl' syntax highlighting [eg vim](https://github.com/beyondmarc/glsl.vim) other editors available
+
 ### Example to experiment with
 The included edge detection sketches are a good starting point eg edge_detect_capture.rb if you've got a webcam.
 ```bash
