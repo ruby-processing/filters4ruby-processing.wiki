@@ -32,8 +32,10 @@ precision mediump float;
 precision mediump int;
 #endif
 ```
-###Other defines for processing shaders (see processing tutorial)
-eg
+###Other defines for processing shaders 
+
+See [processing tutorial](https://processing.org/tutorials/pshader/) eg
+
 ```glsl
 // This line is optional from Processing 2.1 and up
 #define PROCESSING_TEXTURE_SHADER
