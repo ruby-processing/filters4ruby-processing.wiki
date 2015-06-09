@@ -15,8 +15,9 @@ void main( void )
 gl_FragCoord 
 gl_FragColor
 ```
-###Y axis adjustment not required processing coordinates are inverted
-comment out or remove adjustment as in example glsl fragment
+###Y axis adjustment not required 
+
+processing coordinates are inverted comment out or remove adjustment as in example glsl fragment
 ```glsl
 vec2 uv = coords / sketchSize.xy;
   // processing is already using inverted y coordinates
