@@ -2,6 +2,6 @@
 
 * [[Learning about glsl shaders]]
 
-* [[Using watch to prototype shaders]]
+* [[Translating-shaders-for-processing]]
 
 
