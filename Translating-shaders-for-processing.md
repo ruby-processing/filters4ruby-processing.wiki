@@ -23,3 +23,18 @@ vec2 uv = coords / sketchSize.xy;
   // processing is already using inverted y coordinates
   //	uv.y = 1.0-uv.y; 
 ```
+###To make the shader compatible with OpenGL ES and WebGL 
+
+insert the following at top of shader
+```glsl
+#ifdef GL_ES
+precision mediump float;
+precision mediump int;
+#endif
+```
+###Other defines for processing shaders (see processing tutorial)
+eg
+```glsl
+// This line is optional from Processing 2.1 and up
+#define PROCESSING_TEXTURE_SHADER
+```
