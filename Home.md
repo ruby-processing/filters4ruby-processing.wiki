@@ -1,1 +1,7 @@
-Welcome to the filters4ruby-processing wiki!
+* [[Using watch to prototype shaders]]
+
+* [[Learning about glsl shaders]]
+
+* [[Using watch to prototype shaders]]
+
+
